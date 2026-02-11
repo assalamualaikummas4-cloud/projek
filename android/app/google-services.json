@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "184713156653",
+    "project_id": "perpustakaan-salimy",
+    "storage_bucket": "perpustakaan-salimy.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:184713156653:android:cc04fbba1e2a3df4a840a4",
+        "android_client_info": {
+          "package_name": "com.example.ukk_salem"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAH5LIBzjG5LSiSTb6FJZkeNoapHVab1Yk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
